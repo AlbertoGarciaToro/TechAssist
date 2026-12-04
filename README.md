@@ -149,4 +149,4 @@ No realiza reparaciones automáticas, no accede directamente al equipo del usuar
 
 **Proyecto académico individual — Ingeniería en Computación**
 
-UNAM · Facultad de Estudios Superiores Aragón
+UNAM · Facultad de Estudios Superiores Aragón   

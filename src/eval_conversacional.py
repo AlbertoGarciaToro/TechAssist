@@ -28,6 +28,7 @@ VARIANTES = {
     "goodbye": ["gracias por todo", "ya me voy hasta luego"],
     "out_of_domain": ["como cocino arroz rojo", "dime algo sobre la historia de roma"],
 }
+
 vistas = set(pd.read_csv(RAIZ / "data" / "train.csv", encoding="utf-8")["text"].map(normalizar))
 for esperada, frases in VARIANTES.items():
     for f in frases:
@@ -95,6 +96,7 @@ bot.responder("mi pc esta muy lenta")
 bot.responder("todo el tiempo")
 bot.reiniciar()
 e = bot.estado
+
 registrar("5. Reinicio", "estado limpio tras reiniciar",
           e["intencion"] is None and e["paso"] is None and not e["historial"])
 bot.responder("no")
