@@ -1,0 +1,132 @@
+text,intent
+oye mi lap ya no agarra el wifi desde que la movi de cuarto,wifi_connection
+no me sale mi red en la lista y ya reinicie la lap dos veces,wifi_connection
+al darle conectar se queda dando vueltas y luego marca que no se pudo,wifi_connection
+el wifi de la uni no me deja entrar dice credenciales incorrectas pero si son,wifi_connection
+mi pc dejo de mostrar el icono de redes inalambricas,wifi_connection
+tengo todas las barras de wifi pero el navegador me dice sin internet,internet_failure
+desde anoche no hay internet en mi casa y el modem tiene todas las luces prendidas,internet_failure
+conecte el cable ethernet directo al modem y sigue sin navegar,internet_failure
+me aparece el signo de exclamacion en la red y nada abre,internet_failure
+el internet se cae cada diez minutos y toca reiniciar el router,internet_failure
+quiero instalar Photoshop pero el instalador marca error de configuracion,software_installation
+como quito completamente un antivirus que ya no quiero,software_installation
+el setup se queda trabado en 90 por ciento y no avanza,software_installation
+no me deja actualizar el navegador dice que no tengo permisos,software_installation
+intento instalar docker en mi laptop y me tira un error raro,software_installation
+el excel se me cierra solo cada que abro una hoja con macros,software_error
+discord abre una ventana gris y no carga,software_error
+mi juego favorito crashea justo en la pantalla de carga,software_error
+me sale que la aplicacion no responde y tengo que cerrarla desde el administrador,software_error
+el programa de facturacion marca un error y se cierra al generar reportes,software_error
+prendo mi laptop y solo sale un cursor parpadeando en pantalla negra,boot_or_os_failure
+despues de la ultima actualizacion mi windows se queda en reparando y nunca termina,boot_or_os_failure
+me aparecio una pantalla azul con una carita triste y se reinicio,boot_or_os_failure
+mi ubuntu ya no inicia y me manda a un menu raro de grub,boot_or_os_failure
+el equipo entra a recuperacion cada vez que lo enciendo,boot_or_os_failure
+varias teclas de mi laptop se hunden pero no escribe nada,hardware_problem
+mi laptop huele a quemado y se apaga de repente,hardware_problem
+el monitor se ve con un tono verdoso en toda la imagen,hardware_problem
+los puertos usb de mi compu no detectan ni el mouse,hardware_problem
+la bateria se hincho y la tapa de la laptop no cierra bien,hardware_problem
+se me llenaron los 500 gb y no tengo idea de que ocupa tanto,storage_problem
+conecto mi disco externo y windows no lo muestra por ningun lado,storage_problem
+mi usb marca que esta danada y quiero sacar mis archivos,storage_problem
+borre sin querer una carpeta importante y necesito recuperarla,storage_problem
+mi memoria sd dice que hay que formatearla antes de usarla,storage_problem
+ya no me acuerdo de la contrasena con la que entro a mi compu,password_access
+mi cuenta de outlook dice que esta bloqueada por actividad sospechosa,password_access
+el pin de windows hello no me funciona y no hay otra opcion para entrar,password_access
+me pide el codigo de verificacion pero cambie de numero de telefono,password_access
+intente demasiadas veces y ahora no puedo iniciar sesion en mi laptop,password_access
+quiero dejar mi computadora de fabrica porque se la voy a regalar a mi primo,system_restore
+como hago una instalacion limpia de windows 11,system_restore
+me gustaria regresar el sistema a como estaba la semana pasada,system_restore
+voy a borrar todo el disco y empezar desde cero como le hago,system_restore
+hay forma de resetear la pc sin perder mis documentos,system_restore
+hola buen dia,greeting
+que tal como andas,greeting
+buenas tardes tengo una duda,greeting
+ola buenas,greeting
+ey que onda necesito una mano,greeting
+ok eso es todo gracias,goodbye
+mil gracias ya quedo,goodbye
+bueno me voy hasta luego,goodbye
+gracias por la ayuda que tengas buen dia,goodbye
+perfecto ya no ocupo mas nos vemos,goodbye
+cuanto tiempo se hace de cdmx a puebla en carro,out_of_domain
+mi celular samsung no carga la bateria,out_of_domain
+me recomiendas una serie para ver este fin de semana,out_of_domain
+como puedo configurar mi impresora hp por wifi,out_of_domain
+escribeme una carta de renuncia,out_of_domain
+oye mi lap ya no se conecta al wifi desde que la cambie de lugar,wifi_connection
+no aparece mi red en la lista y ya reinicie la compu un par de veces,wifi_connection
+le doy en conectar pero se queda pensando y despues me marca error,wifi_connection
+el wifi de la uni no me acepta la contraseña aunque estoy seguro de que es la correcta,wifi_connection
+mi computadora ya ni siquiera muestra la opcion para conectarme a redes wifi,wifi_connection
+tengo todas las rayitas del wifi pero no puedo abrir ninguna pagina,internet_failure
+desde ayer en la noche no tenemos internet y el modem parece estar funcionando,internet_failure
+conecte mi computadora con cable directo al modem y aun asi no puedo navegar,internet_failure
+me sale un signo de admiracion en el icono de internet y no carga nada,internet_failure
+el internet se desconecta a cada rato y tengo que reiniciar el router,internet_failure
+quiero instalar Photoshop pero al abrir el instalador me aparece un error,software_installation
+como puedo quitar por completo un antivirus que ya no necesito,software_installation
+el instalador llega casi al final y se queda trabado sin hacer nada,software_installation
+quiero actualizar mi navegador pero me dice que no tengo permisos,software_installation
+estoy intentando instalar Docker en mi laptop pero me sale un error que no entiendo,software_installation
+Excel se cierra solito cada vez que intento abrir una hoja con macros,software_error
+abro Discord y nada mas se queda una ventana gris sin cargar,software_error
+mi juego se cierra de golpe justo cuando esta cargando,software_error
+me aparece que el programa dejo de responder y tengo que cerrarlo a la fuerza,software_error
+el programa que uso para facturar se cierra cuando intento generar un reporte,software_error
+prendo mi laptop y solo aparece una rayita parpadeando en la pantalla negra,boot_or_os_failure
+desde la ultima actualizacion Windows se queda intentando reparar y nunca termina,boot_or_os_failure
+me salio una pantalla azul con una carita triste y mi compu se reinicio,boot_or_os_failure
+mi Ubuntu ya no quiere arrancar y me manda a una pantalla de GRUB,boot_or_os_failure
+cada que prendo la computadora me manda directamente al menu de recuperacion,boot_or_os_failure
+algunas teclas de mi laptop se quedaron hundidas y ya no responden,hardware_problem
+mi laptop empieza a oler a quemado y se apaga de repente,hardware_problem
+la pantalla de mi monitor se ve verde aunque cambie los cables,hardware_problem
+ningun puerto USB de mi computadora reconoce el mouse,hardware_problem
+la bateria de mi laptop se esta inflando y ya ni cierra bien la tapa,hardware_problem
+ya se me acabaron los 500 GB del disco y no se que archivos estan ocupando tanto,storage_problem
+conecto mi disco externo pero no aparece por ningun lado en Windows,storage_problem
+mi memoria USB dice que esta dañada y necesito recuperar lo que tengo guardado,storage_problem
+borre por accidente una carpeta importante y quiero recuperar mis archivos,storage_problem
+mi tarjeta SD me pide formatearla antes de poder abrirla,storage_problem
+ya no recuerdo la contraseña que uso para entrar a mi computadora,password_access
+Outlook me dice que mi cuenta esta bloqueada por actividad sospechosa,password_access
+el PIN de Windows Hello no me deja entrar y no me aparece otra forma de iniciar sesion,password_access
+me pide un codigo para verificar mi cuenta pero ya cambie de numero,password_access
+intente entrar muchas veces y ahora mi laptop ya no me deja iniciar sesion,password_access
+voy a regalarle mi computadora a mi primo y quiero dejarla como venia de fabrica,system_restore
+quiero instalar Windows 11 desde cero para dejar limpia mi computadora,system_restore
+hay alguna forma de regresar mi sistema a como estaba la semana pasada,system_restore
+quiero borrar todo el disco y empezar de nuevo con la computadora,system_restore
+necesito resetear mi PC pero quisiera conservar mis documentos,system_restore
+hola buen dia,greeting
+que onda como estas,greeting
+buenas tardes tengo una preguntita,greeting
+holaaa que tal,greeting
+ey que tal necesito que me eches una mano,greeting
+listo eso era todo muchas gracias,goodbye
+muchas gracias ya pude solucionarlo,goodbye
+bueno pues seria todo por ahora hasta luego,goodbye
+te agradezco mucho la ayuda que tengas buen dia,goodbye
+perfecto ya no necesito nada mas nos vemos,goodbye
+cuanto me hago de la ciudad de mexico a Puebla en carro,out_of_domain
+mi Samsung no quiere cargar aunque lo deje conectado,out_of_domain
+recomiendame una buena serie para ver el fin de semana,out_of_domain
+como conecto mi impresora HP al wifi de mi casa,out_of_domain
+me ayudas a escribir una carta para renunciar a mi trabajo,out_of_domain
+
+mi compu va lentisima desde ayer y no se por que,slow_computer
+tarda mucho en cargar el escritorio despues de prender,slow_computer
+se me traba el mouse cuando abro chrome con muchas pestanas,slow_computer
+el ventilador no para y la pc se siente pesadisima,slow_computer
+todo se tarda en abrir y eso que no tengo nada abierto,slow_computer
+mi equipo se congela cada rato y tengo que esperar a que reaccione,slow_computer
+el administrador de tareas marca memoria al 95 por ciento sin abrir nada,slow_computer
+desde que instale unos programas mi pc se arrastra,slow_computer
+hasta escribir un mensaje se atrasa el texto en pantalla,slow_computer
+siento la laptop muy pesada cuando abro excel y el navegador,slow_computer

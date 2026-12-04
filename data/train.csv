@@ -1,0 +1,749 @@
+text,intent
+No puedo conectarme al wifi,wifi_connection
+Mi laptop no detecta ninguna red inalámbrica,wifi_connection
+El wifi de mi casa no aparece en la lista de redes,wifi_connection
+Me sale error al intentar conectarme a la red wifi,wifi_connection
+No me deja entrar a la red aunque la contraseña es correcta,wifi_connection
+La computadora no ve mi red wifi pero el celular sí,wifi_connection
+Se desconecta del wifi cada rato,wifi_connection
+Dice que no se pudo conectar a esta red,wifi_connection
+No me aparece el icono del wifi en la barra de tareas,wifi_connection
+Perdí la opción de wifi en mi compu,wifi_connection
+Mi equipo se queda en obteniendo dirección IP cuando me conecto,wifi_connection
+No logro enlazarme con el router por wifi,wifi_connection
+El adaptador inalámbrico no funciona,wifi_connection
+Mi pc no encuentra redes disponibles,wifi_connection
+Se queda cargando infinitamente al conectar a la red,wifi_connection
+Ya puse la clave del wifi varias veces y no me conecta,wifi_connection
+Después de actualizar ya no puedo conectarme a mi red wifi,wifi_connection
+Necesito ayuda para conectar mi laptop a una red inalámbrica,wifi_connection
+¿Por qué mi computadora no se conecta al wifi?,wifi_connection
+Solo aparecen redes de mis vecinos y la mía no,wifi_connection
+El wifi me marca autenticación fallida,wifi_connection
+Mi laptop no reconoce el wifi de la escuela,wifi_connection
+Se me quitó el wifi y no puedo volver a conectarme,wifi_connection
+Sale un mensaje de que la red rechazó la conexión,wifi_connection
+La tarjeta de red inalámbrica no aparece en el administrador de dispositivos,wifi_connection
+Mi computadora no encuentra el punto de acceso de mi casa,wifi_connection
+Al encender la laptop no aparece ninguna conexión inalámbrica,wifi_connection
+La red inalámbrica aparece pero no me permite seleccionarla,wifi_connection
+Mi equipo rechaza la contraseña de la red aunque estoy seguro de que es correcta,wifi_connection
+Cada vez que suspendo la laptop tengo que volver a configurar el wifi,wifi_connection
+Mi computadora dejó de reconocer las redes inalámbricas después de reiniciarla,wifi_connection
+La conexión inalámbrica se pierde cuando me alejo unos metros del router,wifi_connection
+No puedo agregar una nueva red inalámbrica a mi computadora,wifi_connection
+Mi laptop detecta la red pero falla justo cuando intenta autenticarse,wifi_connection
+El equipo no encuentra redes de 5 GHz aunque otros dispositivos sí,wifi_connection
+La conexión wifi desaparece después de unos minutos de encender el equipo,wifi_connection
+Me pide la clave de la red una y otra vez y nunca termina de conectarse,wifi_connection
+No puedo conectarme a la red inalámbrica de la universidad,wifi_connection
+Mi computadora se conecta a otras redes pero no a la de mi casa,wifi_connection
+La opción para activar las conexiones inalámbricas está deshabilitada,wifi_connection
+Después de instalar un controlador desaparecieron las redes wifi,wifi_connection
+La laptop intenta conectarse a una red guardada pero nunca lo consigue,wifi_connection
+No puedo conectar mi computadora a una red wifi nueva,wifi_connection
+El sistema indica que no se puede conectar a la red seleccionada,wifi_connection
+Mi equipo pierde la conexión inalámbrica cuando lo despierto del modo suspensión,wifi_connection
+La red aparece disponible pero la computadora no consigue establecer el enlace,wifi_connection
+No logro conectar mi PC a la red compartida desde mi teléfono,wifi_connection
+Windows no me permite activar el adaptador wifi,wifi_connection
+Mi laptop se conecta a la red equivocada y no consigo cambiarla,wifi_connection
+La computadora solicita las credenciales de la red pero vuelve a rechazarlas,wifi_connection
+No tengo internet,internet_failure
+Estoy conectado al wifi pero no abre ninguna página,internet_failure
+Dice conectado pero sin acceso a internet,internet_failure
+Mi cable Ethernet no da conexión,internet_failure
+El router tiene luz roja y no hay internet,internet_failure
+Las páginas no cargan aunque tengo señal completa,internet_failure
+Se cayó el internet en toda la casa,internet_failure
+No puedo navegar aunque estoy conectado,internet_failure
+El navegador dice que no hay conexión a internet,internet_failure
+Mi internet va y viene todo el día,internet_failure
+Conecté el cable de red y no pasa nada,internet_failure
+Aparece un triángulo amarillo en el icono de red,internet_failure
+Reinicié el módem y sigue sin haber internet,internet_failure
+Ningún dispositivo de mi casa tiene internet,internet_failure
+Me sale el error de DNS no responde,internet_failure
+Puedo usar WhatsApp pero el navegador no carga,internet_failure
+Mi proveedor dice que hay señal pero yo no tengo internet,internet_failure
+¿Cómo sé si el problema de internet es mi router o mi compu?,internet_failure
+Sin conexión a internet desde esta mañana,internet_failure
+El ping a google no responde,internet_failure
+Cambié el cable de red y sigue sin internet,internet_failure
+Estoy por cable y no me llega internet,internet_failure
+Todas las páginas me dicen que no se puede acceder a este sitio,internet_failure
+Mi conexión aparece como limitada,internet_failure
+Se fue el internet y las luces del módem están parpadeando,internet_failure
+Puedo conectarme al router pero no tengo salida a internet,internet_failure
+La computadora tiene conexión de red pero los servicios en línea no funcionan,internet_failure
+El internet dejó de funcionar aunque no he cambiado ninguna configuración,internet_failure
+Las descargas se interrumpen porque se pierde el acceso a internet,internet_failure
+Puedo entrar a algunos sitios pero otros no responden,internet_failure
+El módem indica que está conectado pero no puedo navegar,internet_failure
+Mi PC tiene conexión por cable pero no recibe respuesta de los servidores,internet_failure
+La conexión funciona durante unos minutos y después deja de responder,internet_failure
+No puedo acceder a servicios en línea desde ningún navegador,internet_failure
+El diagnóstico de red indica que el servidor DNS no está disponible,internet_failure
+Mi computadora no puede comunicarse con la puerta de enlace predeterminada,internet_failure
+La conexión Ethernet aparece activa pero no puedo abrir servicios web,internet_failure
+El internet se interrumpe cuando varios dispositivos están conectados,internet_failure
+Los videos no cargan y las aplicaciones indican que estoy sin conexión,internet_failure
+Mi conexión tiene señal pero no puedo acceder a páginas externas,internet_failure
+Después de cambiar el router sigo sin poder navegar,internet_failure
+El navegador tarda mucho y finalmente indica que no hay conexión,internet_failure
+No puedo actualizar mis aplicaciones porque no hay acceso a internet,internet_failure
+La conexión de red está establecida pero las solicitudes de ping fallan,internet_failure
+Mi computadora recibe una dirección IP pero no consigue acceder a internet,internet_failure
+El servicio de internet funciona en ocasiones y después deja de responder,internet_failure
+El router está encendido pero ninguno de mis equipos puede navegar,internet_failure
+Tengo conexión local pero no puedo acceder a servidores externos,internet_failure
+Las aplicaciones que necesitan internet dejaron de funcionar al mismo tiempo,internet_failure
+El sistema muestra acceso limitado y no permite utilizar servicios en línea,internet_failure
+Mi computadora está muy lenta,slow_computer
+Se traba todo el tiempo,slow_computer
+La laptop tarda una eternidad en abrir cualquier cosa,slow_computer
+El ventilador suena a todo volumen y la compu va lenta,slow_computer
+Mi pc se congela cuando tengo varias pestañas abiertas,slow_computer
+Todo se congela y el mouse tarda en responder,slow_computer
+El administrador de tareas marca el CPU al cien por ciento,slow_computer
+Mi equipo se calienta mucho y se pone lento,slow_computer
+Siento que mi laptop ya no rinde como antes,slow_computer
+Se queda pegada la pantalla unos segundos cada rato,slow_computer
+¿Cómo hago que mi compu vaya más rápido?,slow_computer
+Uso demasiada memoria y se traba,slow_computer
+No puedo ni escribir porque el cursor se atrasa,slow_computer
+Mi computadora funciona a paso de tortuga,slow_computer
+Cada vez que juego se pone muy lenta,slow_computer
+Windows se siente pesado y tarda en responder,slow_computer
+Mi equipo ya es muy viejo y va lentísimo,slow_computer
+El disco aparece al 100% de uso y todo va lento,slow_computer
+Quiero optimizar mi computadora porque va muy mal,slow_computer
+Mi laptop se pone lenta después de un rato de uso,slow_computer
+Hay muchos procesos corriendo y consume muchos recursos,slow_computer
+Tengo bloqueos constantes en la computadora,slow_computer
+Mi pc responde con retraso a todo lo que hago,slow_computer
+Está súper lenta desde que instalé unos programas,slow_computer
+El equipo se siente trabado y con lag,slow_computer
+Mi computadora tarda demasiado en iniciar sesión,slow_computer
+Abrir el explorador de archivos toma varios segundos,slow_computer
+La laptop se vuelve desesperadamente lenta cuando inicio varios programas,slow_computer
+El equipo tarda mucho en apagarse y completar el cierre del sistema,slow_computer
+Las ventanas tardan en reaccionar cuando intento cambiar entre ellas,slow_computer
+Mi computadora se queda pensando cada vez que abro un archivo,slow_computer
+El sistema tarda demasiado en cargar después de introducir mi contraseña,slow_computer
+Al trabajar con varios documentos abiertos el equipo pierde velocidad,slow_computer
+La laptop se vuelve lenta cuando tiene muchas aplicaciones ejecutándose al inicio,slow_computer
+El uso de memoria RAM aumenta y la computadora comienza a responder lentamente,slow_computer
+Mi PC tarda mucho en mostrar el escritorio después de encenderla,slow_computer
+Las operaciones más sencillas tardan demasiado en completarse,slow_computer
+El equipo se queda congelado momentáneamente cuando abro programas pesados,slow_computer
+La computadora pierde rendimiento después de permanecer encendida varias horas,slow_computer
+El cambio entre aplicaciones es muy lento aunque no estoy ejecutando nada pesado,slow_computer
+Mi laptop tarda mucho en cargar las miniaturas de las carpetas,slow_computer
+El sistema responde lentamente cuando intento abrir el menú de inicio,slow_computer
+Mi computadora se vuelve lenta cuando ejecuto varias tareas al mismo tiempo,slow_computer
+Los programas tardan demasiado en iniciar aunque antes abrían rápidamente,slow_computer
+El equipo presenta pequeñas pausas y retrasos durante el uso normal,slow_computer
+Mi PC tarda mucho en completar tareas que antes hacía rápidamente,slow_computer
+El escritorio se queda sin responder durante algunos segundos al iniciar el sistema,slow_computer
+La computadora tiene dificultades para ejecutar aplicaciones de uso cotidiano,slow_computer
+Al abrir el navegador y otras herramientas el rendimiento cae considerablemente,slow_computer
+Mi laptop tarda demasiado en procesar acciones simples como copiar y mover archivos,slow_computer
+No puedo instalar un programa en mi computadora,software_installation
+El instalador se queda congelado a la mitad,software_installation
+Me sale error al instalar Office,software_installation
+No me deja instalar nada porque pide permisos de administrador,software_installation
+Dice que no hay espacio suficiente para instalar la aplicación,software_installation
+¿Cómo desinstalo un programa que ya no uso?,software_installation
+No logro desinstalar un programa completamente,software_installation
+El archivo de instalación está dañado o no abre,software_installation
+Descargué el instalador pero no pasa nada al ejecutarlo,software_installation
+Quiero instalar Python y no sé cómo hacerlo,software_installation
+La actualización del programa se queda en cero por ciento,software_installation
+No me deja actualizar mi antivirus,software_installation
+Windows bloquea la instalación de una aplicación,software_installation
+Me aparece que el paquete de instalación no es compatible,software_installation
+¿Cómo instalo programas en Linux?,software_installation
+El comando apt install me marca error,software_installation
+La instalación termina con un mensaje de fallo,software_installation
+Necesito ayuda para instalar un programa nuevo,software_installation
+No puedo instalar Visual Studio Code,software_installation
+Dice que ya existe otra versión instalada y no continúa,software_installation
+El instalador pide un archivo que no encuentra,software_installation
+No se completa la instalación de Java,software_installation
+Quiero actualizar un programa pero no aparece el botón,software_installation
+Me pide reiniciar para terminar la instalación y se repite siempre,software_installation
+¿Por qué no puedo instalar aplicaciones de la tienda de Microsoft?,software_installation
+Al intentar instalar el programa aparece que falta una dependencia,software_installation
+El asistente de instalación se cierra antes de terminar el proceso,software_installation
+No puedo instalar aplicaciones porque Windows Installer no está disponible,software_installation
+El instalador indica que mi versión de Windows no cumple los requisitos,software_installation
+Intento instalar un programa y aparece un mensaje de que el editor no es de confianza,software_installation
+La instalación se revierte automáticamente justo antes de finalizar,software_installation
+No puedo agregar paquetes nuevos desde el administrador de software de Ubuntu,software_installation
+Al instalar una aplicación en Linux aparece un conflicto entre paquetes,software_installation
+El instalador no reconoce la carpeta de destino que seleccioné,software_installation
+Quiero cambiar la ubicación donde se instalan los programas,software_installation
+La tienda de aplicaciones se queda esperando y nunca descarga el programa,software_installation
+No puedo instalar una aplicación porque mi cuenta no tiene los permisos necesarios,software_installation
+El paquete descargado corresponde a otra arquitectura y no permite instalarlo,software_installation
+La instalación solicita una versión de una biblioteca que no tengo,software_installation
+Al intentar quitar una aplicación aparece que el desinstalador no está disponible,software_installation
+El proceso de desinstalación se interrumpe y el programa sigue apareciendo instalado,software_installation
+No puedo agregar extensiones porque el instalador indica que hay una instalación pendiente,software_installation
+El sistema rechaza el paquete porque no puede verificar su firma,software_installation
+La descarga del programa termina pero el proceso de instalación nunca comienza,software_installation
+No consigo instalar los controladores necesarios para mi impresora,software_installation
+El administrador de paquetes informa que hay paquetes retenidos y no permite continuar,software_installation
+La instalación necesita cerrar otros programas pero no consigue hacerlo,software_installation
+Al actualizar una aplicación aparece que la versión nueva no se puede aplicar sobre la anterior,software_installation
+No puedo instalar una aplicación porque el servicio de instalación está deshabilitado,software_installation
+El instalador detecta archivos de una instalación anterior y cancela el procedimiento,software_installation
+Un programa no abre,software_error
+Mi aplicación se cierra sola,software_error
+Word se cierra sin guardar mis cambios,software_error
+Chrome me dice que dejó de funcionar,software_error
+Me aparece un mensaje de error al abrir Excel,software_error
+La aplicación deja de responder cada vez que la uso,software_error
+Mi juego se cierra al iniciar,software_error
+El programa se queda en pantalla blanca,software_error
+Sale una ventana de error con un código raro,software_error
+Falta un archivo DLL al ejecutar el programa,software_error
+Photoshop se cierra cuando abro un proyecto,software_error
+Después de actualizar la aplicación ya no funciona,software_error
+Zoom no abre y no sé por qué,software_error
+El navegador se cierra solo al abrir ciertas páginas,software_error
+Me marca error 0xc000007b al abrir un juego,software_error
+Mi programa dice que ha dejado de funcionar,software_error
+Outlook no abre y se queda cargando,software_error
+La aplicación abre y se cierra de inmediato,software_error
+Spotify no inicia en mi computadora,software_error
+El programa arroja una excepción no controlada,software_error
+Teams se cierra cuando intento unirme a una reunión,software_error
+Una aplicación me muestra pantalla negra al abrir,software_error
+Cada vez que abro el programa sale un error de runtime,software_error
+Mi aplicación de contabilidad marca un error y no me deja continuar,software_error
+El programa funcionaba bien y de pronto no abre,software_error
+Al guardar un documento la aplicación muestra un error inesperado,software_error
+Mi editor de imágenes no permite exportar los archivos,software_error
+El programa abre correctamente pero algunas de sus funciones no responden,software_error
+Cuando intento imprimir desde una aplicación esta se bloquea,software_error
+Una aplicación muestra caracteres extraños en lugar del contenido,software_error
+El programa no consigue abrir los archivos que antes podía leer,software_error
+Mi editor de código marca errores al ejecutar un proyecto que antes funcionaba,software_error
+La aplicación pierde la conexión con su servidor mientras la estoy utilizando,software_error
+Al reproducir un video el reproductor se congela y deja de responder,software_error
+El programa muestra un error de memoria cuando intento procesar un archivo grande,software_error
+Mi aplicación no conserva los cambios después de cerrar una ventana,software_error
+El software presenta errores gráficos y los elementos aparecen desordenados,software_error
+Al iniciar una videollamada la aplicación deja de responder,software_error
+El programa no reconoce los dispositivos que intento utilizar desde sus opciones,software_error
+Una ventana de la aplicación aparece fuera de la pantalla y no puedo interactuar con ella,software_error
+Mi herramienta de desarrollo se cierra cuando intento compilar un proyecto,software_error
+El reproductor de audio reproduce archivos pero no emite ningún sonido,software_error
+La aplicación muestra datos incorrectos después de cargar un archivo,software_error
+Al abrir un archivo comprimido el programa indica que el formato no es válido,software_error
+El programa se queda bloqueado cuando intento utilizar la función de búsqueda,software_error
+Una aplicación muestra un error de permisos al intentar guardar información en una carpeta,software_error
+Mi navegador pierde todas las pestañas cuando intento restaurar la sesión,software_error
+El software no puede establecer comunicación con la cámara conectada,software_error
+La aplicación presenta errores cada vez que intento iniciar sesión dentro de ella,software_error
+El programa genera un resultado incompleto cuando termina de procesar los datos,software_error
+Mi computadora no arranca el sistema operativo,boot_or_os_failure
+Me sale pantalla azul,boot_or_os_failure
+La pantalla se queda negra al iniciar Windows,boot_or_os_failure
+Mi laptop se queda en el logo de Windows,boot_or_os_failure
+Windows entra en bucle de reparación automática,boot_or_os_failure
+Mi compu se reinicia sola antes de entrar al escritorio,boot_or_os_failure
+Aparece el mensaje de que no se encontró ningún sistema operativo,boot_or_os_failure
+Linux no arranca después de actualizar,boot_or_os_failure
+Me aparece un código de error de parada en pantalla azul,boot_or_os_failure
+Windows no inicia y me manda a modo recuperación,boot_or_os_failure
+Mi equipo se queda en pantalla de carga infinita,boot_or_os_failure
+La actualización de Windows se quedó trabada y no inicia,boot_or_os_failure
+Grub me muestra una consola en vez de arrancar Ubuntu,boot_or_os_failure
+Mi computadora enciende pero nunca llega al escritorio,boot_or_os_failure
+Salió un error de archivo del sistema dañado,boot_or_os_failure
+¿Cómo entro al modo seguro?,boot_or_os_failure
+Después de una actualización Windows ya no abre,boot_or_os_failure
+El sistema dice que falta el archivo de arranque,boot_or_os_failure
+Mi Windows muestra un error crítico y se reinicia,boot_or_os_failure
+Al prender solo veo texto blanco sobre fondo negro,boot_or_os_failure
+Mi laptop se queda en la pantalla del fabricante,boot_or_os_failure
+El escritorio no carga después de iniciar Windows,boot_or_os_failure
+Sale un código de error al encender y Windows no carga,boot_or_os_failure
+Mi sistema operativo no responde desde que lo actualicé,boot_or_os_failure
+Después de encender la computadora aparece el mensaje operating system not found,boot_or_os_failure
+Ubuntu muestra un kernel panic y deja de iniciar,boot_or_os_failure
+El sistema entra directamente al entorno de recuperación en lugar de cargar normalmente,boot_or_os_failure
+Mi computadora muestra un error de arranque relacionado con el gestor de inicio,boot_or_os_failure
+Al iniciar Linux aparece el mensaje initramfs y no continúa la carga,boot_or_os_failure
+Windows muestra un error de configuración del sistema durante el arranque,boot_or_os_failure
+El equipo no puede completar el inicio porque hay archivos esenciales del sistema dañados,boot_or_os_failure
+Después de instalar otro sistema operativo ya no aparece el menú para elegir entre Windows y Linux,boot_or_os_failure
+La computadora se queda reiniciando durante la carga del kernel,boot_or_os_failure
+Al encender el equipo aparece un mensaje indicando que el dispositivo de arranque no está disponible,boot_or_os_failure
+Windows no puede completar la secuencia de inicio y vuelve a mostrar el menú de recuperación,boot_or_os_failure
+Linux se detiene durante el proceso de inicio y muestra mensajes de error del sistema,boot_or_os_failure
+El sistema operativo deja de cargar después de modificar la configuración de arranque,boot_or_os_failure
+Mi computadora muestra un error relacionado con el archivo BCD al intentar iniciar Windows,boot_or_os_failure
+El equipo no consigue iniciar después de una interrupción durante una actualización del sistema,boot_or_os_failure
+Windows muestra una pantalla de recuperación y no permite continuar con el inicio normal,boot_or_os_failure
+Al iniciar Ubuntu aparece un error relacionado con el montaje de las particiones,boot_or_os_failure
+Mi PC se reinicia repetidamente antes de terminar de cargar los servicios del sistema,boot_or_os_failure
+El gestor de arranque GRUB indica que no encuentra la partición del sistema,boot_or_os_failure
+El sistema operativo no consigue cargar porque falla un controlador esencial durante el inicio,boot_or_os_failure
+Al prender la computadora aparece un mensaje de que el volumen de arranque está inaccesible,boot_or_os_failure
+Windows inicia en un entorno de recuperación y no consigue reparar los problemas automáticamente,boot_or_os_failure
+Después de cambiar las particiones del disco el sistema operativo dejó de arrancar,boot_or_os_failure
+Linux muestra errores críticos durante el inicio y termina en una consola de emergencia,boot_or_os_failure
+La computadora no logra completar el proceso de inicio después de un apagado inesperado,boot_or_os_failure
+Mi teclado no funciona,hardware_problem
+Algunas teclas de mi laptop no responden,hardware_problem
+La pantalla de mi laptop tiene líneas de colores,hardware_problem
+Mi pantalla parpadea constantemente,hardware_problem
+La laptop no carga aunque está conectada al cargador,hardware_problem
+La batería se descarga en menos de una hora,hardware_problem
+Mi computadora no enciende cuando presiono el botón,hardware_problem
+El puerto USB no reconoce ningún dispositivo,hardware_problem
+Mi mouse no responde y ya le cambié las pilas,hardware_problem
+No sale imagen en el monitor externo,hardware_problem
+Escucho pitidos cuando enciendo mi computadora,hardware_problem
+Creo que se dañó la memoria RAM de mi equipo,hardware_problem
+El ventilador de mi laptop hace un ruido extraño,hardware_problem
+La pantalla se ve muy oscura aunque suba el brillo,hardware_problem
+El touchpad dejó de funcionar,hardware_problem
+Mi laptop se apaga sola por sobrecalentamiento,hardware_problem
+Las bocinas no emiten ningún sonido,hardware_problem
+La cámara web no funciona,hardware_problem
+Tengo una mancha negra en el centro de la pantalla,hardware_problem
+Mi cargador se calienta demasiado,hardware_problem
+El micrófono de mi computadora no capta mi voz,hardware_problem
+Se cayó mi laptop y ahora la pantalla está rota,hardware_problem
+Mi tarjeta gráfica da artefactos en pantalla,hardware_problem
+Quiero saber si mi RAM está fallando,hardware_problem
+El puerto HDMI no transmite video al televisor,hardware_problem
+El teclado integrado de mi computadora escribe caracteres diferentes a los que presiono,hardware_problem
+La bisagra de mi laptop está floja y la pantalla no se sostiene correctamente,hardware_problem
+Mi monitor muestra manchas y zonas con colores diferentes,hardware_problem
+El botón de encendido de la computadora se hundió y ya no responde,hardware_problem
+La computadora no reconoce los audífonos conectados al puerto de audio,hardware_problem
+Uno de los ventiladores internos dejó de girar,hardware_problem
+Mi laptop detecta el cargador pero no recibe energía correctamente,hardware_problem
+La pantalla del monitor tiene una franja horizontal permanente,hardware_problem
+El lector de tarjetas de mi computadora no reconoce ninguna tarjeta,hardware_problem
+Mi mouse presenta movimientos erráticos aunque la superficie está limpia,hardware_problem
+La computadora se apaga cuando muevo ligeramente el cable de alimentación,hardware_problem
+El monitor pierde la imagen y muestra el mensaje de señal no disponible,hardware_problem
+Una de las teclas de mi teclado se quedó hundida,hardware_problem
+Mi laptop tiene una batería inflada y la carcasa comenzó a levantarse,hardware_problem
+La computadora emite un zumbido mecánico desde el interior,hardware_problem
+El puerto de carga está flojo y debo acomodar el conector para que funcione,hardware_problem
+La tarjeta de sonido de mi equipo dejó de detectar dispositivos de audio,hardware_problem
+Mi pantalla táctil ya no reconoce los movimientos de mis dedos,hardware_problem
+El monitor presenta píxeles de colores que permanecen encendidos,hardware_problem
+La computadora no reconoce la tarjeta gráfica instalada,hardware_problem
+El puerto de red Ethernet está físicamente flojo y el conector no queda sujeto,hardware_problem
+Mi laptop tiene una tecla que se desprendió del teclado,hardware_problem
+El equipo vibra demasiado cuando comienza a girar el ventilador,hardware_problem
+La memoria RAM no queda correctamente sujeta en la ranura de la placa base,hardware_problem
+La webcam integrada presenta una imagen distorsionada incluso con diferentes aplicaciones,hardware_problem
+Mi disco duro está lleno,storage_problem
+Se me acabó el espacio en la computadora,storage_problem
+La computadora no detecta mi disco duro externo,storage_problem
+Mi memoria USB no se lee,storage_problem
+Perdí archivos importantes de mi disco,storage_problem
+Borré un documento por error y quiero recuperarlo,storage_problem
+Dice que el disco está casi lleno,storage_problem
+Mi SSD no aparece en el equipo,storage_problem
+¿Cómo libero espacio en mi laptop?,storage_problem
+La unidad C se quedó sin espacio disponible,storage_problem
+Me pide formatear el disco para poder usarlo,storage_problem
+No puedo copiar archivos porque no hay espacio,storage_problem
+Mi disco duro hace ruidos de clic,storage_problem
+Se corrompió mi memoria SD y no abre,storage_problem
+Mis archivos aparecen como dañados,storage_problem
+No encuentro la carpeta donde guardé mis fotos,storage_problem
+¿Cómo particiono mi disco duro?,storage_problem
+El disco externo aparece sin formato,storage_problem
+Quiero saber qué ocupa tanto espacio en mi almacenamiento,storage_problem
+La computadora dice que el disco tiene sectores defectuosos,storage_problem
+Mi pendrive dice que está protegido contra escritura,storage_problem
+Necesito mover archivos a otra unidad porque no cabe más,storage_problem
+Mi disco duro dejó de ser reconocido de repente,storage_problem
+Se llenó la memoria de mi laptop sin saber por qué,storage_problem
+Mi tarjeta de memoria muestra menos capacidad de la real,storage_problem
+Quiero trasladar mis documentos de un disco mecánico a una unidad SSD,storage_problem
+Mi unidad externa aparece con capacidad de cero bytes,storage_problem
+El sistema muestra que una partición tiene espacio sin asignar,storage_problem
+No puedo acceder a una partición porque aparece como RAW,storage_problem
+Quiero ampliar la partición donde tengo instalado el sistema operativo,storage_problem
+Mi disco externo tarda demasiado en transferir archivos,storage_problem
+La papelera ocupa demasiado espacio y necesito vaciarla,storage_problem
+El sistema de archivos de mi unidad presenta errores,storage_problem
+Mi computadora muestra una partición duplicada que no reconozco,storage_problem
+No puedo expulsar de forma segura mi disco externo porque indica que está en uso,storage_problem
+El proceso de copia se detiene cuando intento transferir archivos grandes,storage_problem
+Quiero comprobar el estado de salud de mi unidad de almacenamiento,storage_problem
+Mi disco aparece con una capacidad distinta a la que debería tener,storage_problem
+Después de cambiar el sistema de archivos ya no puedo abrir mis documentos,storage_problem
+La unidad externa aparece conectada pero no tiene una letra asignada,storage_problem
+Necesito encontrar archivos duplicados que están ocupando espacio,storage_problem
+El sistema no permite reducir el tamaño de una partición,storage_problem
+Mi disco tiene muy poco espacio libre aunque eliminé varios archivos,storage_problem
+Quiero crear una partición independiente para guardar mis documentos,storage_problem
+La computadora tarda mucho en leer los datos de mi unidad externa,storage_problem
+No puedo extraer los archivos de una copia de seguridad,storage_problem
+Mi unidad de almacenamiento aparece como sin inicializar,storage_problem
+El sistema indica que hay errores en la estructura de directorios del disco,storage_problem
+Quiero saber cómo verificar y reparar errores del sistema de archivos,storage_problem
+El espacio disponible de mi unidad disminuye aunque no estoy guardando archivos nuevos,storage_problem
+Olvidé mi contraseña de Windows,password_access
+No puedo iniciar sesión en mi computadora,password_access
+Mi cuenta de usuario está bloqueada,password_access
+Dice que la contraseña es incorrecta pero estoy seguro de que es esa,password_access
+¿Cómo restablezco mi contraseña?,password_access
+No recuerdo mi PIN de inicio de sesión,password_access
+Mi cuenta de Microsoft fue bloqueada,password_access
+Se me olvidó la clave de mi laptop,password_access
+El sistema dice que mi cuenta está deshabilitada,password_access
+No logro entrar a mi correo porque no me acepta la contraseña,password_access
+Perdí acceso a mi cuenta de Google,password_access
+Quiero cambiar la contraseña de mi usuario,password_access
+Necesito recuperar mi cuenta porque no tengo acceso,password_access
+Me pide verificación en dos pasos y no tengo mi celular,password_access
+Olvidé la contraseña del administrador de mi equipo,password_access
+No puedo entrar a mi sesión después de varios intentos,password_access
+Mi huella digital ya no desbloquea la laptop,password_access
+La pantalla de inicio no acepta mi clave,password_access
+Cómo desbloqueo mi usuario en Linux,password_access
+Mi cuenta dice que tiene demasiados intentos fallidos,password_access
+No me llega el código para recuperar mi contraseña,password_access
+Mi contraseña expiró y no me deja cambiarla,password_access
+Alguien cambió mi contraseña y no puedo entrar,password_access
+Perdí la contraseña de mi cuenta en línea,password_access
+El inicio de sesión dice credenciales inválidas,password_access
+Mi usuario aparece en la pantalla pero no puedo acceder a mi perfil,password_access
+Windows solicita las credenciales de administrador y no recuerdo cuáles son,password_access
+El sistema no reconoce mi nombre de usuario aunque está escrito correctamente,password_access
+No puedo desbloquear mi sesión después de que la computadora entró en suspensión,password_access
+Mi cuenta local de Windows no me permite cambiar las credenciales,password_access
+El inicio de sesión con reconocimiento facial dejó de funcionar y necesito acceder a mi cuenta,password_access
+Linux rechaza mi contraseña cuando intento entrar desde la pantalla de inicio,password_access
+Mi perfil de usuario aparece temporalmente y no puedo acceder a mi configuración habitual,password_access
+No recuerdo la contraseña que configuré para mi usuario de Ubuntu,password_access
+El sistema solicita una clave de administrador para realizar cambios y no la tengo,password_access
+Mi cuenta de usuario no aparece entre las opciones disponibles para iniciar sesión,password_access
+El inicio de sesión indica que mi contraseña debe actualizarse antes de continuar,password_access
+No puedo acceder a mi equipo porque olvidé la contraseña de mi cuenta local,password_access
+La computadora me pide una clave de seguridad que no recuerdo,password_access
+Mi sesión se bloquea automáticamente y no acepta mis credenciales para desbloquearla,password_access
+No puedo utilizar mi cuenta porque el administrador de la organización restringió el acceso,password_access
+El sistema no acepta mi nueva contraseña después de cambiarla,password_access
+Perdí el acceso al método de autenticación que utilizaba para entrar a mi cuenta,password_access
+Mi usuario de Windows aparece bloqueado y necesito recuperar el acceso,password_access
+No puedo iniciar sesión porque el teclado no introduce correctamente mi contraseña,password_access
+La autenticación de mi cuenta falla aunque puedo recordar mis credenciales,password_access
+El sistema me solicita una clave de recuperación para poder acceder a mi cuenta,password_access
+Quiero configurar una nueva contraseña para mi usuario de Linux,password_access
+Mi cuenta solicita confirmar mi identidad antes de permitirme iniciar sesión,password_access
+No puedo acceder al escritorio porque el sistema rechaza las credenciales de mi perfil,password_access
+Quiero restaurar mi computadora a valores de fábrica,system_restore
+¿Cómo formateo mi laptop?,system_restore
+Necesito reinstalar Windows desde cero,system_restore
+Quiero volver a dejar mi equipo como nuevo,system_restore
+¿Cómo restauro el sistema a un punto anterior?,system_restore
+Quiero borrar todo y empezar de nuevo en mi compu,system_restore
+Me gustaría resetear mi laptop sin perder mis archivos,system_restore
+¿Cómo hago una restauración de fábrica?,system_restore
+Quiero formatear mi equipo y no sé por dónde empezar,system_restore
+Necesito reinstalar el sistema operativo,system_restore
+¿Cómo restablezco Windows conservando mis documentos?,system_restore
+Voy a vender mi computadora y quiero borrar todo,system_restore
+Quiero instalar Linux de nuevo desde cero,system_restore
+¿Cómo creo un punto de restauración?,system_restore
+Mi equipo está muy mal y prefiero formatearlo,system_restore
+Quiero regresar mi laptop a su estado original,system_restore
+¿Qué necesito para reinstalar Windows con una USB?,system_restore
+Deseo restablecer la configuración de mi computadora,system_restore
+¿Cómo limpio por completo mi disco y reinstalo todo?,system_restore
+Quiero hacer un reset total del equipo,system_restore
+¿Se puede restaurar mi computadora a como estaba ayer?,system_restore
+Me conviene formatear o restaurar mi laptop,system_restore
+Necesito una guía para dejar mi pc en configuración de fábrica,system_restore
+Quiero reiniciar mi computadora desde cero con una instalación limpia,system_restore
+¿Cómo restauro mi equipo desde la partición de recuperación?,system_restore
+Quiero regresar Windows a una instalación limpia sin conservar configuraciones anteriores,system_restore
+Necesito restablecer mi PC porque voy a entregársela a otra persona,system_restore
+¿Cómo puedo borrar mis datos personales y dejar el equipo de fábrica?,system_restore
+Quiero recuperar la configuración original con la que venía mi laptop,system_restore
+Necesito hacer una instalación limpia de Ubuntu en mi computadora,system_restore
+¿De qué manera puedo restaurar Windows utilizando las opciones avanzadas?,system_restore
+Quiero eliminar mis programas y configuraciones para comenzar de nuevo,system_restore
+¿Cómo puedo reinstalar el sistema operativo utilizando una memoria booteable?,system_restore
+Necesito regresar mi computadora a una versión anterior del sistema,system_restore
+Quiero dejar únicamente el sistema operativo y eliminar mis aplicaciones instaladas,system_restore
+¿Puedo restablecer mi laptop desde el entorno de recuperación?,system_restore
+Quiero hacer una instalación nueva de Linux y eliminar la anterior,system_restore
+¿Cómo puedo borrar las particiones actuales antes de instalar Windows nuevamente?,system_restore
+Necesito devolver mi computadora a su configuración inicial de software,system_restore
+Quiero quitar todos mis archivos y aplicaciones mediante un restablecimiento completo,system_restore
+¿Existe alguna forma de reinstalar Windows sin utilizar el procedimiento habitual?,system_restore
+Quiero recuperar una instalación anterior del sistema mediante un punto de restauración,system_restore
+Voy a regalar mi PC y necesito restablecerla para el nuevo propietario,system_restore
+¿Cómo puedo utilizar una imagen de recuperación para reinstalar el sistema?,system_restore
+Quiero sustituir mi instalación actual de Windows por una instalación desde cero,system_restore
+Necesito eliminar la configuración personalizada y volver a los valores predeterminados,system_restore
+Me gustaría comenzar nuevamente con una instalación limpia de mi sistema operativo,system_restore
+Quiero restaurar la computadora utilizando una copia de recuperación del fabricante,system_restore
+¿Cómo puedo restablecer completamente Ubuntu a una instalación nueva?,system_restore
+Necesito preparar mi equipo para venderlo mediante un borrado y restablecimiento completo,system_restore
+Hola,greeting
+Buenos días,greeting
+Buenas tardes,greeting
+Buenas noches,greeting
+Hola qué tal,greeting
+Qué onda,greeting
+Hey,greeting
+Hola buenas,greeting
+Saludos,greeting
+Hola asistente,greeting
+Buen día,greeting
+Hola cómo estás,greeting
+Qué tal,greeting
+Hola necesito ayuda,greeting
+Holi,greeting
+Buenas,greeting
+Hola amigo,greeting
+Qué hubo,greeting
+Hola me puedes ayudar,greeting
+Hola vengo a pedir ayuda,greeting
+Oye hola,greeting
+Hola TechAssist,greeting
+Muy buenas,greeting
+Hola un gusto,greeting
+Bienvenido,greeting
+¿Qué tal todo?,greeting
+Muy buenos días,greeting
+Buenas noches ¿qué tal?,greeting
+Qué tal asistente,greeting
+Hola buenas tardes,greeting
+Hey ¿qué tal?,greeting
+"Buen día, ¿cómo va todo?",greeting
+Qué hay de nuevo,greeting
+"Hola TechAssist, ¿qué tal?",greeting
+¿Cómo andamos?,greeting
+Qué gusto saludarte,greeting
+Buenas ¿cómo te encuentras?,greeting
+"Hola, ¿todo bien?",greeting
+Un placer saludarte,greeting
+"Qué tal, buen día",greeting
+Hola de nuevo,greeting
+Muy buenas noches,greeting
+"Ey, ¿cómo va?",greeting
+"Saludos, asistente",greeting
+"Hola, ¿qué cuentas?",greeting
+"Qué tal, ¿cómo estás?",greeting
+"Hey, buenas",greeting
+"Hola, espero que estés bien",greeting
+"Buen día, asistente",greeting
+Gracias,goodbye
+Muchas gracias por tu ayuda,goodbye
+Adiós,goodbye
+Hasta luego,goodbye
+Nos vemos,goodbye
+Eso es todo por ahora,goodbye
+Ya me funcionó gracias,goodbye
+Listo gracias por la ayuda,goodbye
+Chao,goodbye
+Hasta pronto,goodbye
+Perfecto muchas gracias,goodbye
+Eso era todo lo que necesitaba,goodbye
+Me despido y gracias,goodbye
+Bye,goodbye
+Cuídate,goodbye
+Ya quedó resuelto gracias,goodbye
+No necesito nada más,goodbye
+Te agradezco mucho,goodbye
+Que tengas buen día,goodbye
+Ok gracias por todo,goodbye
+Ya no tengo más dudas,goodbye
+Hasta la próxima,goodbye
+Genial con eso me basta,goodbye
+Gracias por tu tiempo,goodbye
+Me retiro por hoy,goodbye
+"Eso sería todo, hasta luego",goodbye
+Te agradezco la atención,goodbye
+"Perfecto, nos vemos después",goodbye
+Por ahora me retiro,goodbye
+"Muchas gracias, que estés bien",goodbye
+Hasta otra ocasión,goodbye
+Con eso termino por hoy,goodbye
+"Gracias, fue de mucha ayuda",goodbye
+"Me voy, que tengas buena tarde",goodbye
+"Todo perfecto, hasta la próxima",goodbye
+"Excelente, gracias y hasta luego",goodbye
+Por el momento no tengo más consultas,goodbye
+Que tengas una excelente noche,goodbye
+Gracias por acompañarme,goodbye
+"Bueno, eso sería todo",goodbye
+Hasta otra,goodbye
+"Te agradezco el apoyo, hasta pronto",goodbye
+"Ya terminé por ahora, gracias",goodbye
+"Fue un gusto, hasta luego",goodbye
+Nos hablamos después,goodbye
+"Muchas gracias, me despido",goodbye
+Con esto cierro la consulta,goodbye
+"Listo, no tengo nada más que preguntar",goodbye
+"Gracias por resolver mi duda, hasta pronto",goodbye
+"Me despido, que tengas un buen día",goodbye
+¿Qué clima hará mañana?,out_of_domain
+Dame una receta de tacos al pastor,out_of_domain
+¿Quién ganó el partido de ayer?,out_of_domain
+Cuéntame un chiste,out_of_domain
+¿Cuál es la capital de Francia?,out_of_domain
+Recomiéndame una película para esta noche,out_of_domain
+¿Cómo se llega al centro de la ciudad?,out_of_domain
+Escribe un poema sobre el amor,out_of_domain
+¿Cuánto cuesta un vuelo a Cancún?,out_of_domain
+Ayúdame con mi tarea de matemáticas,out_of_domain
+¿Qué opinas de la política actual?,out_of_domain
+Dime un consejo para conseguir pareja,out_of_domain
+¿Cómo programo una página web en Python?,out_of_domain
+Explícame cómo funciona un bucle for,out_of_domain
+Mi celular no prende,out_of_domain
+Se me rompió la pantalla de mi iPhone,out_of_domain
+¿Qué laptop me recomiendas comprar?,out_of_domain
+Quiero hackear el wifi de mi vecino,out_of_domain
+¿Cómo configuro mi televisión inteligente?,out_of_domain
+Mi impresora no imprime,out_of_domain
+¿Cuál es mejor entre PlayStation y Xbox?,out_of_domain
+¿Cómo gano dinero por internet?,out_of_domain
+Dime qué signo zodiacal soy,out_of_domain
+¿Cómo se hace un pastel de chocolate?,out_of_domain
+¿Quién fue el primer presidente de México?,out_of_domain
+¿Cuáles son los mejores restaurantes para cenar este fin de semana?,out_of_domain
+Explícame las reglas básicas del ajedrez,out_of_domain
+Necesito una rutina de ejercicios para ganar masa muscular,out_of_domain
+¿Quién escribió Don Quijote de la Mancha?,out_of_domain
+Ayúdame a organizar un viaje a Japón,out_of_domain
+¿Cuál es la diferencia entre un sustantivo y un adjetivo?,out_of_domain
+Recomiéndame canciones para escuchar mientras estudio,out_of_domain
+¿Cómo puedo preparar una salsa verde?,out_of_domain
+Quiero aprender a tocar la guitarra,out_of_domain
+¿Cuánto mide la Torre Eiffel?,out_of_domain
+Ayúdame a redactar una carta de presentación para un empleo,out_of_domain
+¿Qué equipo tiene más campeonatos de fútbol en México?,out_of_domain
+¿Cómo puedo programar un videojuego desde cero?,out_of_domain
+Enséñame a crear una aplicación para Android,out_of_domain
+¿Qué teléfono celular tiene la mejor cámara actualmente?,out_of_domain
+Necesito ayuda para configurar mi reloj inteligente,out_of_domain
+¿Cómo puedo entrar a una cuenta ajena sin que se den cuenta?,out_of_domain
+"Quiero comprar una computadora, ¿cuál me conviene por mi presupuesto?",out_of_domain
+¿Cómo puedo editar un video para subirlo a TikTok?,out_of_domain
+Explícame cómo funciona una impresora 3D y cuál debería comprar,out_of_domain
+¿Qué documentos necesito para tramitar mi pasaporte?,out_of_domain
+Ayúdame a resolver una ecuación de segundo grado,out_of_domain
+¿Cómo puedo conectar mi consola Nintendo Switch al televisor?,out_of_domain
+Dime cuáles son los destinos turísticos más baratos de México,out_of_domain
+Necesito consejos para cuidar mis plantas de interior,out_of_domain
+Estoy conectado al router pero ninguna página abre,internet_failure
+Tengo señal completa de wifi y aun así no hay internet,internet_failure
+La luz de internet del módem está en rojo,internet_failure
+Mi laptop no ve ninguna red wifi disponible,wifi_connection
+El wifi pide contraseña y la rechaza siempre,wifi_connection
+Mi compu tarda mucho en abrir los programas y se calienta,slow_computer
+Solo el navegador va lento pero lo demás funciona bien,software_error
+Excel se queda congelado y se cierra al abrir un archivo grande,software_error
+Al instalar el programa me dice que falta espacio en el disco,software_installation
+Instalé un programa y ahora Windows no arranca,boot_or_os_failure
+Mi laptop enciende pero se queda en una pantalla negra con el logo,boot_or_os_failure
+Presiono el botón de encendido y no se prende ni una luz,hardware_problem
+Se me hace que la memoria RAM esta fallando porque se reinicia sola,hardware_problem
+La pantalla se ve con rayas verticales desde ayer,hardware_problem
+Mi memoria externa dice que necesita formatearse pero tiene mis fotos,storage_problem
+El disco duro se llena solo y no se por que,storage_problem
+No encuentro mis archivos despues de una actualizacion,storage_problem
+Mi disco duro ya no suena y no aparece en el equipo,storage_problem
+Olvide el pin de mi laptop y ya no puedo entrar,password_access
+Cambie mi clave ayer y hoy no la recuerdo,password_access
+Ya no me deja entrar a mi correo de la escuela,password_access
+Quiero que mi equipo quede como el primer dia por que esta muy lento,system_restore
+Necesito formatear mi pc para entregarla a otra persona,system_restore
+Prefiero reinstalar todo en lugar de seguir arreglando fallas,system_restore
+Quiero borrar mi cuenta de usuario y todos mis datos del equipo,system_restore
+¿Cómo recupero mi cuenta de Instagram?,out_of_domain
+Mi televisor no se conecta al wifi,out_of_domain
+La impresora dice que no encuentra la computadora,out_of_domain
+Mi iPhone no carga,out_of_domain
+Mi celular Android está muy lento,out_of_domain
+¿Qué celular me conviene comprar?,out_of_domain
+¿Cuál es el mejor procesador para jugar?,out_of_domain
+Enséñame a programar en Java,out_of_domain
+¿Cómo funciona la inteligencia artificial?,out_of_domain
+Ayúdame a hacer un ensayo sobre la historia de México,out_of_domain
+Cómo robo la contraseña de otra persona,out_of_domain
+Quiero espiar el celular de mi pareja,out_of_domain
+Qué me recomiendas para bajar de peso,out_of_domain
+Cuál es el significado de la vida,out_of_domain
+Cómo se juega ajedrez,out_of_domain
+Dime cuánto es quince por doce,out_of_domain
+Traduce esta frase al inglés por favor,out_of_domain
+¿Dónde puedo comprar boletos para un concierto?,out_of_domain
+Cuéntame algo interesante sobre los planetas,out_of_domain
+Mi router no tiene luz y quiero cambiar de compañía de internet,out_of_domain
+Como instalo una aplicación en mi telefono,out_of_domain
+Mi consola de videojuegos no conecta a internet,out_of_domain
+Explícame qué es una criptomoneda,out_of_domain
+Hola buenas tardes mi pc muestra pantalla azul desde esta mañana,boot_or_os_failure
+Buenas noches no puedo entrar a mi cuenta de Windows,password_access
+Mi computadora obtiene conexión del router pero el servidor DNS no resuelve ningún dominio,internet_failure
+El icono de red indica que estoy conectado mediante Ethernet pero no puedo acceder a sitios externos,internet_failure
+Puedo acceder al panel del router desde mi PC pero no consigo navegar por internet,internet_failure
+La computadora encuentra varias redes inalámbricas pero ninguna permite establecer conexión,wifi_connection
+Mi laptop detecta el punto de acceso pero rechaza la conexión antes de asignar una dirección IP,wifi_connection
+El adaptador wifi funciona en otros equipos pero mi computadora no consigue asociarse a ninguna red,wifi_connection
+Todo el sistema responde normalmente excepto el navegador que se bloquea al abrir una pestaña,software_error
+Mi editor de texto funciona bien hasta que intento guardar un documento y entonces se cierra,software_error
+Las demás aplicaciones funcionan correctamente pero mi programa de videoconferencias no reconoce la cámara,software_error
+El equipo tarda varios minutos en responder incluso cuando no tengo ninguna aplicación abierta,slow_computer
+La computadora pierde velocidad al iniciar el escritorio aunque todavía no he abierto ningún programa,slow_computer
+Todas las ventanas del sistema se retrasan al mismo tiempo cuando utilizo el equipo,slow_computer
+El instalador de un controlador se interrumpe porque no encuentra una dependencia necesaria,software_installation
+Puedo utilizar el programa normalmente pero su asistente de actualización no consigue descargar la nueva versión,software_installation
+La aplicación ya está instalada y funciona pero quiero eliminarla completamente del equipo,software_installation
+Después de conectar una memoria externa el puerto USB no proporciona energía a ningún dispositivo,hardware_problem
+El puerto USB está flojo y la computadora pierde la conexión cuando muevo el conector,hardware_problem
+Mi memoria externa aparece conectada pero el sistema no puede leer su sistema de archivos,storage_problem
+Puedo utilizar otros dispositivos USB pero mi unidad externa no aparece entre las unidades disponibles,storage_problem
+Windows llega hasta la pantalla de inicio de sesión pero rechaza las credenciales de mi usuario,password_access
+"El equipo termina de cargar el sistema y muestra la pantalla de acceso, pero mi cuenta aparece bloqueada",password_access
+La computadora muestra un error de arranque antes de presentar cualquier pantalla para introducir la contraseña,boot_or_os_failure
+El sistema operativo no consigue completar el inicio y muestra un error del gestor de arranque,boot_or_os_failure
+"No tengo un problema de funcionamiento, quiero eliminar la configuración actual y reinstalar el sistema desde cero",system_restore
+Mi computadora funciona correctamente pero necesito borrar su contenido y prepararla para entregarla a otra persona,system_restore
+Necesito crear una aplicación móvil para publicar fotografías,out_of_domain
+¿Cómo puedo diseñar un logotipo para mi emprendimiento?,out_of_domain
+Ayúdame a elaborar una presentación sobre energías renovables,out_of_domain
+Quiero aprender a utilizar Photoshop para diseñar carteles,out_of_domain
+¿Cómo puedo crear una tienda en línea para vender ropa?,out_of_domain
+Explícame cómo funciona el mercado de valores,out_of_domain
+Necesito calcular cuánto debo pagar de impuestos este año,out_of_domain
+¿Qué cámara fotográfica es recomendable para principiantes?,out_of_domain
+¿Cómo puedo sincronizar mis contactos entre dos teléfonos celulares?,out_of_domain
+Quiero aprender a desarrollar videojuegos con Unity,out_of_domain
+Ayúdame a escribir una canción de rock,out_of_domain
+¿Cuáles son los requisitos para obtener una licencia de conducir?,out_of_domain
+¿Cómo puedo conectar unos audífonos Bluetooth a mi teléfono?,out_of_domain
+Recomiéndame una serie de ciencia ficción para ver el fin de semana,out_of_domain
+Quiero diseñar una base de datos para administrar un restaurante,out_of_domain
+¿Cómo puedo recuperar una publicación eliminada de Facebook?,out_of_domain
+Necesito consejos para comenzar un negocio de comida,out_of_domain
+¿Qué diferencias existen entre una cámara réflex y una mirrorless?,out_of_domain
+Explícame cómo funciona el sistema electoral mexicano,out_of_domain
+Quiero aprender a tocar el piano desde cero,out_of_domain
+¿Cómo puedo crear una animación en Blender?,out_of_domain
+Ayúdame a planear una rutina para correr cinco kilómetros,out_of_domain
+¿Cuáles son las mejores universidades para estudiar arquitectura?,out_of_domain
+Necesito recomendaciones para comprar una tableta electrónica,out_of_domain
+¿Cómo puedo mejorar la calidad de mis fotografías para Instagram?,out_of_domain

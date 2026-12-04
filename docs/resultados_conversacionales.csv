@@ -1,0 +1,50 @@
+grupo,caso,resultado,detalle
+1. Variantes no vistas,mi laptop ya no encuentra mi red,PASS,esperada=wifi_connection | predicha=wifi_connection (0.94)
+1. Variantes no vistas,no logro entrar al wifi de la oficina,PASS,esperada=wifi_connection | predicha=wifi_connection (0.84)
+1. Variantes no vistas,tengo wifi pero no abre ninguna pagina,PASS,esperada=internet_failure | predicha=internet_failure (0.73)
+1. Variantes no vistas,el modem tiene luz roja y no navego,PASS,esperada=internet_failure | predicha=internet_failure (0.64)
+1. Variantes no vistas,mi laptop va lentisima,PASS,esperada=slow_computer | predicha=slow_computer (0.57)
+1. Variantes no vistas,se pone pesada la computadora al abrir varios programas,PASS,esperada=slow_computer | predicha=slow_computer (0.90)
+1. Variantes no vistas,el instalador marca error al terminar,PASS,esperada=software_installation | predicha=software_installation (0.94)
+1. Variantes no vistas,quiero desinstalar una aplicacion y no me deja,PASS,esperada=software_installation | predicha=software_installation (0.61)
+1. Variantes no vistas,mi aplicacion se cierra sola al abrirla,PASS,esperada=software_error | predicha=software_error (0.98)
+1. Variantes no vistas,excel dice que dejo de funcionar,PASS,esperada=software_error | predicha=software_error (0.73)
+1. Variantes no vistas,mi pc no pasa del logo de windows,PASS,esperada=boot_or_os_failure | predicha=boot_or_os_failure (0.64)
+1. Variantes no vistas,me salio la pantalla azul otra vez,PASS,esperada=boot_or_os_failure | predicha=boot_or_os_failure (0.70)
+1. Variantes no vistas,mi teclado dejo de funcionar,PASS,esperada=hardware_problem | predicha=hardware_problem (0.87)
+1. Variantes no vistas,la pantalla de mi laptop parpadea,PASS,esperada=hardware_problem | predicha=hardware_problem (0.85)
+1. Variantes no vistas,me quede sin espacio en el disco,PASS,esperada=storage_problem | predicha=storage_problem (0.97)
+1. Variantes no vistas,perdi unos archivos importantes,PASS,esperada=storage_problem | predicha=storage_problem (0.51)
+1. Variantes no vistas,mi cuenta esta bloqueada,PASS,esperada=password_access | predicha=password_access (0.89)
+1. Variantes no vistas,quiero formatear mi laptop,PASS,esperada=system_restore | predicha=system_restore (0.91)
+1. Variantes no vistas,quiero dejar mi pc de fabrica,PASS,esperada=system_restore | predicha=system_restore (0.82)
+1. Variantes no vistas,buenas que tal,PASS,esperada=greeting | predicha=greeting (0.99)
+1. Variantes no vistas,hola buen dia,PASS,esperada=greeting | predicha=greeting (0.99)
+1. Variantes no vistas,gracias por todo,PASS,esperada=goodbye | predicha=goodbye (0.97)
+1. Variantes no vistas,ya me voy hasta luego,PASS,esperada=goodbye | predicha=goodbye (0.93)
+1. Variantes no vistas,como cocino arroz rojo,PASS,esperada=out_of_domain | predicha=out_of_domain (0.51)
+1. Variantes no vistas,dime algo sobre la historia de roma,PASS,esperada=out_of_domain | predicha=out_of_domain (0.76)
+2. Conversaciones multi-turno,slow_computer | turno 1: mi pc esta muy lenta,PASS,
+2. Conversaciones multi-turno,slow_computer | turno 2: todo el tiempo,PASS,
+2. Conversaciones multi-turno,slow_computer | turno 3: no sigue igual,PASS,
+2. Conversaciones multi-turno,wifi_connection | turno 1: no puedo conectarme al wifi,PASS,
+2. Conversaciones multi-turno,wifi_connection | turno 2: no aparece mi red,PASS,
+2. Conversaciones multi-turno,wifi_connection | turno 3: ya funciono,PASS,
+2. Conversaciones multi-turno,storage_problem | turno 1: mi disco esta lleno,PASS,
+2. Conversaciones multi-turno,storage_problem | turno 2: el externo,PASS,
+2. Conversaciones multi-turno,storage_problem | turno 3: gracias,PASS,
+2. Conversaciones multi-turno,password_access | turno 1: no puedo acceder a mi cuenta,PASS,
+2. Conversaciones multi-turno,password_access | turno 2: es mi correo de gmail,PASS,
+2. Conversaciones multi-turno,password_access | turno 3: no sigue igual,PASS,
+2. Conversaciones multi-turno,cambio de tema (saludo a mitad de flujo) | turno 1: no tengo internet,PASS,
+2. Conversaciones multi-turno,cambio de tema (saludo a mitad de flujo) | turno 2: hola,PASS,
+2. Conversaciones multi-turno,cambio de tema (saludo a mitad de flujo) | turno 3: no,PASS,
+3. Ambiguas,ayuda,PASS,
+3. Ambiguas,no funciona,PASS,
+3. Ambiguas,que hago,PASS,
+3. Ambiguas,tengo un problema,PASS,
+4. Fuera de dominio,cual es la capital de francia,PASS,
+4. Fuera de dominio,recomiendame una pelicula para hoy,PASS,
+4. Fuera de dominio,como se hace un pastel de vainilla,PASS,
+5. Reinicio,estado limpio tras reiniciar,PASS,
+5. Reinicio,'no' tras reiniciar no continúa el flujo anterior,PASS,

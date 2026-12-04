@@ -1,0 +1,430 @@
+{
+  "wifi_connection": {
+    "preguntas": [
+      "¿Tu equipo ve la red en la lista de Wi-Fi o te marca algún error al conectar?",
+      "¿Tu red aparece en la lista o te sale un error al intentar conectarte?",
+      "Para ubicar el problema: ¿no aparece tu red o aparece pero da error?"
+    ],
+    "opciones": {
+      "no_ve_red": ["no aparece", "no la veo", "no la ve", "no detecta", "no sale", "no hay redes", "ninguna red", "no ve"],
+      "error": ["error", "mensaje", "no me deja", "rechaza", "contrasena", "clave", "no se pudo", "no conecta"]
+    },
+    "ramas": {
+      "no_ve_red": [
+        [
+          "Activa y desactiva el modo avión y confirma que el Wi-Fi esté encendido (tecla Fn o interruptor).",
+          "Revisa que el adaptador Wi-Fi esté habilitado: tecla Fn, interruptor físico o Configuración de red.",
+          "Comprueba que el Wi-Fi no esté apagado y que el modo avión esté desactivado."
+        ],
+        [
+          "Reinicia el adaptador desde Configuración de red y acércate al router para descartar problemas de señal.",
+          "Desactiva y vuelve a activar el adaptador inalámbrico, y prueba más cerca del router.",
+          "Reinicia tu equipo y el router, y revisa si el adaptador aparece en el Administrador de dispositivos."
+        ]
+      ],
+      "error": [
+        [
+          "Olvida la red guardada y vuelve a conectarte escribiendo la contraseña con cuidado.",
+          "Borra la red de tus redes guardadas y conéctate de nuevo desde cero.",
+          "Elimina la red conocida, reinicia el Wi-Fi y vuelve a introducir la clave."
+        ],
+        [
+          "Reinicia el router y el equipo, y actualiza el controlador de la tarjeta de red.",
+          "Apaga el router un minuto, enciéndelo y prueba de nuevo; si sigue, actualiza el controlador Wi-Fi.",
+          "Reinicia ambos equipos y revisa si hay una actualización del controlador de red."
+        ]
+      ]
+    }
+  },
+  "internet_failure": {
+    "preguntas": [
+      "¿Otros dispositivos (celular, otra computadora) sí tienen internet?",
+      "¿En otros dispositivos de tu casa sí funciona el internet?",
+      "Para ubicar la falla: ¿tu celular u otro equipo sí navega con la misma red?"
+    ],
+    "opciones": {
+      "otros_si": ["si", "solo mi compu", "solo en la compu", "solo esta", "solo en este", "otros si", "el celular si"],
+      "otros_no": ["no", "ninguno", "nadie", "tampoco", "todos sin", "ningun dispositivo"]
+    },
+    "ramas": {
+      "otros_si": [
+        [
+          "El problema parece de tu equipo. Reinicia la computadora y ejecuta el solucionador de problemas de red.",
+          "Si solo falla tu equipo, reinícialo y usa el diagnóstico de red del sistema.",
+          "Parece local a tu equipo: reinícialo y corre el solucionador de red."
+        ],
+        [
+          "Restablece la red: en Windows ejecuta `ipconfig /release` y `ipconfig /renew`, o cambia el DNS a 8.8.8.8.",
+          "Renueva la IP (`ipconfig /release` y `ipconfig /renew`) y prueba con el DNS 8.8.8.8.",
+          "Prueba cambiar el servidor DNS a 8.8.8.8 y renovar tu dirección IP."
+        ]
+      ],
+      "otros_no": [
+        [
+          "La falla parece del router o del proveedor. Apaga el módem 30 segundos, enciéndelo y espera dos minutos.",
+          "Desconecta el módem y el router un minuto, vuelve a conectarlos y espera a que estabilicen sus luces.",
+          "Reinicia el módem y el router, y espera unos minutos antes de volver a probar."
+        ],
+        [
+          "Revisa que los cables estén firmes y que la luz de internet no esté en rojo. Si lo está, contacta a tu proveedor.",
+          "Verifica los cables del módem; si la luz de internet sigue roja o apagada, llama a tu proveedor.",
+          "Confirma que los cables estén bien conectados y reporta la falla a tu proveedor si persiste."
+        ]
+      ]
+    }
+  }
+
+    ,
+  "slow_computer": {
+    "preguntas": [
+      "¿Va lenta todo el tiempo o solo cuando usas algún programa en particular?",
+      "¿La lentitud es general o aparece con una aplicación específica?",
+      "Para ubicar la causa: ¿se traba siempre o solo con ciertos programas?"
+    ],
+    "opciones": {
+      "programa": ["programa", "aplicacion", "app", "navegador", "chrome", "juego", "solo con", "solo cuando", "excel", "word"],
+      "siempre": ["siempre", "todo el tiempo", "todo", "general", "cualquier", "en todo", "constante"]
+    },
+    "ramas": {
+      "programa": [
+        [
+          "Cierra el programa, ábrelo de nuevo y revisa en el Administrador de tareas cuánto CPU y memoria consume.",
+          "Reinicia esa aplicación y mira en el Administrador de tareas si está usando demasiados recursos.",
+          "Ciérrala por completo y vuelve a abrirla, vigilando su consumo en el Administrador de tareas."
+        ],
+        [
+          "Actualiza el programa y, si sigue lento, desinstálalo y vuélvelo a instalar.",
+          "Busca una actualización de esa aplicación; si no mejora, reinstálala.",
+          "Instala la última versión del programa o reinstálalo desde cero."
+        ]
+      ],
+      "siempre": [
+        [
+          "Abre el Administrador de tareas, cierra los programas que más consumen y desactiva apps innecesarias al inicio.",
+          "Revisa en el Administrador de tareas qué procesos usan más recursos y quita programas del inicio.",
+          "Cierra procesos pesados y desactiva del arranque las aplicaciones que no necesites."
+        ],
+        [
+          "Libera espacio en el disco (al menos 15% libre), reinicia el equipo y busca virus con tu antivirus.",
+          "Borra archivos temporales, deja espacio libre en el disco y analiza el equipo con el antivirus.",
+          "Libera almacenamiento, reinicia y haz un análisis completo en busca de malware."
+        ]
+      ]
+    }
+  },
+  "software_installation": {
+    "preguntas": [
+      "¿Qué programa intentas instalar y qué mensaje aparece?",
+      "¿Te sale algún mensaje de error o el instalador simplemente se queda trabado?",
+      "¿El instalador marca un error, pide permisos o se congela?"
+    ],
+    "opciones": {
+      "permisos": ["permiso", "administrador", "bloquea", "bloqueado", "no autorizado", "autorizacion"],
+      "espacio": ["espacio", "lleno", "memoria", "no cabe"],
+      "congelado": ["congela", "trabado", "se queda", "no avanza", "no pasa nada", "porciento", "por ciento", "cero", "cargando"],
+      "error": ["error", "mensaje", "falla", "dañado", "danado", "corrupto", "no es compatible", "incompatible"]
+    },
+    "ramas": {
+      "permisos": [
+        [
+          "Haz clic derecho sobre el instalador y elige 'Ejecutar como administrador'.",
+          "Ejecuta el instalador como administrador (clic derecho, 'Ejecutar como administrador').",
+          "Abre el instalador con permisos de administrador desde el menú de clic derecho."
+        ],
+        [
+          "Desactiva temporalmente el antivirus o SmartScreen y vuelve a intentarlo, y vuélvelo a activar al terminar.",
+          "Pausa el antivirus un momento mientras instalas, y actívalo de nuevo al finalizar.",
+          "Revisa si el antivirus o Windows bloquea la instalación y permite el instalador manualmente."
+        ]
+      ],
+      "espacio": [
+        [
+          "Libera espacio: vacía la papelera, borra archivos temporales y desinstala programas que no uses.",
+          "Elimina archivos innecesarios y vacía la papelera para dejar espacio al instalador.",
+          "Borra temporales y programas sin uso hasta tener espacio suficiente."
+        ],
+        [
+          "Instala en otra unidad si tienes más espacio, o usa la Liberación de espacio de Windows.",
+          "Cambia la ruta de instalación a otra unidad con más espacio libre.",
+          "Usa 'Liberador de espacio en disco' y vuelve a ejecutar la instalación."
+        ]
+      ],
+      "congelado": [
+        [
+          "Cierra el instalador, reinicia el equipo y vuelve a ejecutarlo con la conexión estable.",
+          "Reinicia la computadora y relanza el instalador, sin abrir otros programas pesados.",
+          "Termina el proceso desde el Administrador de tareas, reinicia y prueba de nuevo."
+        ],
+        [
+          "Vuelve a descargar el instalador desde el sitio oficial, pues el archivo pudo quedar dañado.",
+          "Descarga de nuevo el instalador desde la página oficial del programa.",
+          "El archivo puede estar corrupto: bájalo otra vez desde la fuente oficial."
+        ]
+      ],
+      "error": [
+        [
+          "Descarga el instalador de nuevo desde el sitio oficial y verifica que sea compatible con tu sistema (32 o 64 bits).",
+          "Baja otra vez el instalador oficial y confirma que corresponda a tu versión de Windows y arquitectura.",
+          "Revisa los requisitos del programa y descarga el instalador correcto desde la fuente oficial."
+        ],
+        [
+          "Desinstala restos de versiones anteriores, reinicia y ejecuta el instalador como administrador.",
+          "Elimina versiones previas del programa, reinicia el equipo y vuelve a instalar como administrador.",
+          "Quita instalaciones anteriores, reinicia y prueba la instalación de nuevo."
+        ]
+      ]
+    }
+  },
+  "software_error": {
+    "preguntas": [
+      "¿Qué aplicación falla y qué pasa exactamente: no abre o se cierra sola?",
+      "¿La aplicación no llega a abrir o se cierra después de abrirla?",
+      "¿El programa ni siquiera inicia o se cierra mientras lo usas?"
+    ],
+    "opciones": {
+      "cierra": ["cierra", "cierro", "se cae", "crashea", "deja de funcionar", "se sale", "se apaga", "mientras"],
+      "no_abre": ["no abre", "no inicia", "no arranca", "no carga", "no responde", "ni abre", "pantalla negra", "pantalla blanca", "se queda cargando"]
+    },
+    "ramas": {
+      "cierra": [
+        [
+          "Actualiza la aplicación a su última versión y reinicia el equipo.",
+          "Busca actualizaciones del programa y reinicia la computadora antes de volver a abrirlo.",
+          "Instala la versión más reciente del programa y reinicia el equipo."
+        ],
+        [
+          "Revisa que haya memoria y espacio libres, y desinstala y reinstala la aplicación.",
+          "Cierra otros programas para liberar memoria y, si sigue, reinstala la aplicación.",
+          "Libera recursos del equipo y reinstala el programa si el cierre persiste."
+        ]
+      ],
+      "no_abre": [
+        [
+          "Ejecuta la aplicación como administrador y termina cualquier proceso suyo desde el Administrador de tareas.",
+          "Cierra todos los procesos del programa en el Administrador de tareas y ábrelo como administrador.",
+          "Finaliza sus procesos en segundo plano y ábrelo con permisos de administrador."
+        ],
+        [
+          "Repara la aplicación desde Configuración > Aplicaciones, o desinstálala y vuelve a instalarla.",
+          "Usa la opción 'Reparar' del programa en Configuración, o reinstálalo desde cero.",
+          "Prueba reparar la aplicación desde Aplicaciones instaladas; si no, reinstálala."
+        ]
+      ]
+    }
+  },
+  "boot_or_os_failure": {
+    "preguntas": [
+      "¿Llega a mostrar el logo o alguna pantalla, o se queda completamente negra?",
+      "Al encender, ¿ves el logo del fabricante o Windows, o la pantalla permanece negra?",
+      "¿El equipo muestra alguna imagen al arrancar o no aparece nada?"
+    ],
+    "opciones": {
+      "logo": ["logo", "windows", "reparando", "reparacion", "azul", "error", "carga", "recuperacion", "grub", "ubuntu", "linux", "bucle", "reinicia"],
+      "negra": ["negra", "negro", "nada", "no muestra", "sin imagen", "en blanco", "cursor"]
+    },
+    "ramas": {
+      "logo": [
+        [
+          "Fuerza el apagado tres veces seguidas para entrar al entorno de recuperación e inicia en Modo seguro.",
+          "Apaga el equipo a la fuerza durante el arranque tres veces para abrir las opciones de recuperación y elige Modo seguro.",
+          "Entra al entorno de recuperación (apagado forzado tres veces) y arranca en Modo seguro."
+        ],
+        [
+          "Desde recuperación usa 'Reparación de inicio' o 'Restaurar sistema' a un punto anterior.",
+          "En las opciones de recuperación prueba 'Reparación de inicio' y luego 'Restaurar sistema'.",
+          "Prueba la Reparación de inicio y, si no basta, restaura el sistema a una fecha anterior."
+        ]
+      ],
+      "negra": [
+        [
+          "Desconecta el cargador y los dispositivos USB, mantén presionado el botón de encendido 30 segundos y enciende de nuevo.",
+          "Quita cargador, USB y accesorios, mantén el botón de encendido 30 segundos y vuelve a prender.",
+          "Retira todo lo conectado, deja presionado el encendido 30 segundos y prueba arrancar otra vez."
+        ],
+        [
+          "Conecta un monitor externo para descartar la pantalla, y revisa si la RAM está bien colocada.",
+          "Prueba con un monitor externo; si hay imagen, falla la pantalla. Si no, revisa la memoria RAM.",
+          "Usa otro monitor para descartar la pantalla y verifica que la RAM esté bien asentada."
+        ]
+      ]
+    }
+  },
+  "hardware_problem": {
+    "preguntas": [
+      "¿Qué componente falla: teclado, pantalla, USB, batería o cargador?",
+      "¿Qué parte del equipo tiene el problema: pantalla, teclado, puertos o batería?",
+      "Cuéntame qué componente falla y desde cuándo: ¿pantalla, teclado, USB, batería?"
+    ],
+    "opciones": {
+      "pantalla": ["pantalla", "monitor", "imagen", "brillo", "rayas", "lineas", "parpadea", "video"],
+      "teclado": ["teclado", "tecla", "teclas", "touchpad", "mouse", "raton"],
+      "usb": ["usb", "puerto", "puertos", "hdmi", "dispositivo"],
+      "bateria": ["bateria", "cargador", "carga", "enciende", "prende", "calienta", "ventilador", "apaga"]
+    },
+    "ramas": {
+      "pantalla": [
+        [
+          "Conecta un monitor externo: si ahí se ve bien, el problema es la pantalla o su cable interno.",
+          "Prueba con un monitor externo para saber si falla la pantalla o la tarjeta de video.",
+          "Usa un monitor externo; si funciona, la falla está en la pantalla de tu equipo."
+        ],
+        [
+          "Actualiza o reinstala el controlador de video; si persiste, requiere revisión técnica.",
+          "Reinstala el driver de la tarjeta gráfica y, si no mejora, lleva el equipo a revisión.",
+          "Actualiza los controladores de video; de continuar la falla, es hardware y necesita un técnico."
+        ]
+      ],
+      "teclado": [
+        [
+          "Reinicia el equipo y prueba el dispositivo en otro puerto o con un teclado externo.",
+          "Reinicia y conecta un teclado o mouse externo para confirmar si el fallo es físico.",
+          "Prueba con un periférico externo para ver si el problema es del componente o del sistema."
+        ],
+        [
+          "Limpia el teclado con aire comprimido y reinstala el controlador desde el Administrador de dispositivos.",
+          "Sopla con aire comprimido entre las teclas y reinstala el controlador del dispositivo.",
+          "Quita el polvo con aire comprimido y reinstala el driver desde Administrador de dispositivos."
+        ]
+      ],
+      "usb": [
+        [
+          "Prueba otro puerto y otro dispositivo, y reinicia el equipo.",
+          "Conecta el dispositivo en un puerto distinto y prueba con otro aparato.",
+          "Cambia de puerto y de dispositivo para saber cuál de los dos falla."
+        ],
+        [
+          "Reinstala los controladores USB desde el Administrador de dispositivos y reinicia.",
+          "Desinstala los controladores USB desde el Administrador de dispositivos y reinicia para reinstalarlos.",
+          "Actualiza o reinstala el controlador del controlador USB y reinicia el equipo."
+        ]
+      ],
+      "bateria": [
+        [
+          "Prueba otro cargador compatible y otro enchufe, y revisa que el cable no esté dañado.",
+          "Usa otro cargador o toma de corriente para descartar un cargador defectuoso.",
+          "Cambia de enchufe y, si puedes, prueba con otro cargador compatible."
+        ],
+        [
+          "Apaga el equipo, desconecta todo, mantén el botón de encendido 30 segundos y vuelve a conectar. Si sigue, la batería o la placa necesitan revisión.",
+          "Desconecta todo, mantén el encendido presionado 30 segundos y prueba otra vez; si persiste, hay que revisar la batería.",
+          "Haz un reinicio completo (sin cargador, 30 segundos de encendido). Si no cambia, lleva el equipo a revisión de batería."
+        ]
+      ]
+    }
+  },
+  "storage_problem": {
+    "preguntas": [
+      "¿El problema es con el disco interno de tu equipo o con una memoria externa (USB, disco externo, SD)?",
+      "¿Hablamos del disco de tu computadora o de una unidad externa?",
+      "¿Se trata del almacenamiento interno o de una memoria USB, disco externo o tarjeta SD?"
+    ],
+    "opciones": {
+      "externo": ["externo", "usb", "pendrive", "memoria", "sd", "tarjeta", "flash"],
+      "interno": ["interno", "disco", "ssd", "computadora", "laptop", "compu", "equipo", "unidad c"]
+    },
+    "ramas": {
+      "externo": [
+        [
+          "Prueba la unidad en otro puerto o en otra computadora, y revisa si aparece en Administración de discos.",
+          "Conéctala a otro puerto u otro equipo y mira si aparece en Administración de discos.",
+          "Cambia de puerto, prueba en otra computadora y revisa Administración de discos."
+        ],
+        [
+          "No la formatees si tiene datos importantes. Asígnale una letra de unidad en Administración de discos o usa un programa de recuperación.",
+          "Evita formatear si hay archivos valiosos; intenta asignar letra de unidad o usar software de recuperación.",
+          "Antes de formatear, intenta recuperar tus archivos con un programa de recuperación de datos."
+        ]
+      ],
+      "interno": [
+        [
+          "Libera espacio: vacía la papelera, borra temporales y usa 'Liberador de espacio en disco'. Revisa qué ocupa más con el Almacenamiento de Windows.",
+          "Usa Configuración > Almacenamiento para ver qué ocupa espacio y borra lo innecesario.",
+          "Vacía la papelera y elimina temporales; después revisa en Almacenamiento qué carpetas pesan más."
+        ],
+        [
+          "Revisa el estado del disco con 'chkdsk' o con una herramienta de diagnóstico y respalda tus datos cuanto antes.",
+          "Ejecuta 'chkdsk' para buscar errores y haz una copia de seguridad de lo importante.",
+          "Analiza el disco con una herramienta de diagnóstico y respalda tus archivos por si falla."
+        ]
+      ]
+    }
+  },
+  "password_access": {
+    "preguntas": [
+      "¿Hablamos de la sesión de tu equipo o de una cuenta en línea (correo, Microsoft, Google)?",
+      "¿No puedes entrar a tu computadora o a una cuenta en internet?",
+      "¿El problema es al iniciar sesión en el equipo o en una cuenta en línea?"
+    ],
+    "opciones": {
+      "en_linea": ["correo", "microsoft", "google", "cuenta en linea", "en linea", "outlook", "gmail", "internet", "red social", "instagram", "facebook", "escuela"],
+      "equipo": ["equipo", "computadora", "compu", "laptop", "windows", "sesion", "pc", "usuario", "local", "linux", "pin"]
+    },
+    "ramas": {
+      "en_linea": [
+        [
+          "Usa la opción '¿Olvidaste tu contraseña?' de la página de inicio de sesión y sigue el proceso de recuperación.",
+          "En la pantalla de acceso elige 'Olvidé mi contraseña' y verifica tu identidad con tu correo o teléfono de respaldo.",
+          "Inicia la recuperación desde 'Olvidé mi contraseña' con tu correo o número registrado."
+        ],
+        [
+          "Si no tienes acceso a tu teléfono o correo de respaldo, usa el formulario de recuperación de cuenta del servicio.",
+          "Intenta la recuperación de cuenta del proveedor, indicando datos que solo tú conozcas.",
+          "Si perdiste tu método de verificación, usa el formulario oficial de recuperación de cuenta."
+        ]
+      ],
+      "equipo": [
+        [
+          "Si usas cuenta Microsoft, restablece la contraseña desde otro dispositivo en account.live.com/password/reset.",
+          "Cambia la contraseña de tu cuenta Microsoft desde otro dispositivo y úsala en tu equipo.",
+          "Desde otro dispositivo, restablece tu cuenta Microsoft y vuelve a iniciar sesión."
+        ],
+        [
+          "Si es una cuenta local, usa las preguntas de seguridad o inicia con otro usuario administrador y cambia la clave. Si no hay otro acceso, tendrás que restaurar el sistema.",
+          "En cuentas locales, entra con otro administrador para cambiar la contraseña; si no existe, habrá que restaurar el equipo.",
+          "Prueba las preguntas de seguridad o un usuario administrador distinto para restablecerla."
+        ]
+      ]
+    }
+  },
+  "system_restore": {
+    "preguntas": [
+      "Antes de empezar: ¿quieres conservar tus archivos personales o borrar todo?",
+      "¿Necesitas conservar tus documentos y fotos o puedes borrar todo?",
+      "Para elegir el método: ¿quieres mantener tus archivos o empezar completamente de cero?"
+    ],
+    "opciones": {
+  "borrar": ["borrar todo", "borrar", "de cero", "desde cero", "limpio", "vender", "regalar", "no importa", "quitar todo", "empezar de nuevo"],
+  "conservar": ["conservar", "mantener", "guardar", "sin perder", "no perder", "mis archivos", "documentos", "fotos", "conservarlos"]},
+    "ramas": {
+      "conservar": [
+        [
+          "En Windows ve a Configuración > Sistema > Recuperación > 'Restablecer este PC' y elige 'Conservar mis archivos'.",
+          "Usa 'Restablecer este PC' en Configuración > Recuperación y selecciona 'Conservar mis archivos'.",
+          "Abre Recuperación en Configuración y elige 'Restablecer este PC' manteniendo tus archivos."
+        ],
+        [
+          "Aun así, respalda lo importante en una unidad externa o en la nube antes de empezar.",
+          "Antes de restablecer, copia tus archivos clave a un disco externo o a la nube.",
+          "Haz primero una copia de seguridad de tus documentos, por si algo sale mal."
+        ]
+      ],
+      "borrar": [
+        [
+          "Respalda lo que quieras salvar y en Recuperación elige 'Restablecer este PC' > 'Quitar todo'.",
+          "Después de respaldar, usa 'Restablecer este PC' y elige 'Quitar todo'.",
+          "Guarda tus datos importantes y elige 'Quitar todo' en 'Restablecer este PC'."
+        ],
+        [
+          "Para una instalación limpia, crea una USB de arranque con la herramienta oficial del fabricante del sistema y arranca desde ella.",
+          "Descarga la herramienta oficial de creación de medios, haz una USB de arranque e instala desde cero.",
+          "Crea un medio de instalación en USB desde el sitio oficial y reinstala el sistema por completo."
+        ]
+      ]
+    }
+  }
+
+
+
+
+
+}

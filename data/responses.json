@@ -1,0 +1,52 @@
+  {
+    "greeting": [
+      "¡Hola! Soy TechAssist. Cuéntame, ¿qué problema tienes con tu computadora?",
+      "¡Hola! ¿En qué te puedo ayudar con tu equipo hoy?",
+      "¡Qué tal! Dime qué le pasa a tu computadora y lo revisamos."
+    ],
+    "goodbye": [
+      "¡De nada! Si surge otro problema, aquí estaré.",
+      "Un gusto ayudarte. ¡Que tengas buen día!",
+      "¡Hasta luego! Escríbeme si algo más falla."
+    ],
+    "out_of_domain": [
+      "Solo puedo ayudarte con problemas de computadoras (red, sistema, software, hardware, almacenamiento o cuentas).",
+      "Eso queda fuera de lo que sé. Puedo ayudarte con fallas de tu PC o laptop, ¿tienes alguna?",
+      "No puedo ayudarte con eso, pero si tu computadora tiene algún problema, cuéntame."
+    ],
+    "fallback": [
+      "No estoy seguro de haberte entendido. ¿Puedes describir el problema con otras palabras?",
+      "No logré identificar tu problema. ¿Qué síntoma notas en tu computadora?",
+      "Perdón, no te entendí bien. ¿Me cuentas qué está fallando y desde cuándo?"
+    ],
+    "seguimiento": [
+      "¿Eso resolvió el problema?",
+      "¿Con eso se solucionó?",
+      "¿Funcionó?"
+    ],
+    "resuelto": [
+    "¡Qué bueno que se resolvió! Si algo más falla, dime.",
+    "¡Excelente! Me alegra que funcionara.",
+    "Perfecto, problema resuelto. Aquí estoy si necesitas algo más."
+  ],
+  "escalar": [
+    "Ya probamos lo básico sin éxito. Te recomiendo acudir a un técnico presencial.",
+    "Parece un caso que requiere revisión física. Lleva el equipo a un servicio técnico.",
+    "No tengo más pasos básicos para esto. Un técnico podrá revisarlo directamente."
+  ],
+  "no_entendido_opcion": [
+    "No te entendí del todo.",
+    "No pude interpretar esa respuesta.",
+    "Creo que no capté tu respuesta."
+  ],
+  "sin_flujo": [
+    "Entendí tu problema, pero aún no tengo una guía para eso. ¿Puedes darme más detalles?",
+    "Ese tema todavía no lo tengo cubierto del todo. ¿Qué síntoma notas exactamente?",
+    "Aún no tengo pasos para ese caso. Cuéntame más y veo cómo ayudarte."
+  ],
+  "ambigua": [
+    "Cuéntame un poco más: ¿qué le pasa a tu computadora y desde cuándo?",
+    "Necesito más detalles. ¿Qué síntoma notas: internet, lentitud, un programa, la pantalla...?",
+    "Para ayudarte mejor, descríbeme el problema: ¿qué intentas hacer y qué ocurre?"
+  ]
+}
